@@ -1,12 +1,12 @@
 # House3D
 
-Landing page de teste do House3D. É um site estático (HTML e CSS puros), sem etapa de build.
+Loja virtual da House3D (impressão 3D). É um site estático (HTML e CSS puros), sem etapa de build.
 
 ## Estrutura
 
 | Arquivo       | Para que serve                                   |
 |---------------|--------------------------------------------------|
-| `index.html`  | Landing page                                     |
+| `index.html`  | Loja: produtos, carrinho e links de WhatsApp     |
 | `404.html`    | Página exibida quando a URL não existe           |
 | `favicon.svg` | Ícone da aba do navegador                        |
 | `robots.txt`  | Permite que buscadores indexem o site            |
